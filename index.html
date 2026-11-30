@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1715">
+  <meta name="description" content="یاریدەدەری زیرەکی دەستکرد بە زمانی کوردیی سۆرانی">
+  <title>Kurdish Private AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">K</div><div><strong>Kurdish Private AI</strong><small>یاریدەدەری تایبەتی تۆ</small></div></div>
+      <button class="new-chat" id="newChat">＋ گفتوگۆی نوێ</button>
+      <div class="side-note"><span class="dot"></span><span>ئامادەیە بۆ گفتوگۆ</span></div>
+      <div class="sidebar-bottom">
+        <div class="privacy-card"><span class="lock">⌑</span><div><b>تایبەتییەکەت گرنگە</b><small>مێژووی ئەم وەشانە لە وێبگەڕەکەتدا دەمێنێتەوە.</small></div></div>
+        <small class="version">وەشانی سەرەتایی · 1.1</small>
+      </div>
+    </aside>
+    <section class="chat-area">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="کردنەوەی لیست">☰</button>
+        <div class="top-title"><span class="status-dot"></span><b>گفتوگۆی تایبەتی</b></div>
+        <span class="adult-tag">18+</span>
+      </header>
+      <section class="welcome" id="welcome">
+        <div class="hero-icon">✦</div><p class="eyebrow">بەخێربێیت بۆ</p>
+        <h1>Kurdish <em>Private AI</em></h1>
+        <p class="welcome-copy">یاریدەدەری کوردیی تۆ بۆ گفتوگۆ، بیرکردنەوە و وەڵامدانەوەی پرسیارەکانت.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="سڵاو، خۆت بناسێنە">👋 <span>سڵاو، خۆت بناسێنە</span></button>
+          <button class="suggestion" data-prompt="دەتوانیت بە کوردیی سۆرانی یارمەتیم بدەیت؟">💬 <span>بە کوردی قسە بکەین</span></button>
+          <button class="suggestion" data-prompt="ڕێنماییم بکە بۆ گفتوگۆیەکی تەندروست و بە ڕەزامەندی">♡ <span>گفتوگۆی تایبەتی و تەندروست</span></button>
+        </div>
+      </section>
+      <section class="messages" id="messages" aria-live="polite"></section>
+      <div class="composer-wrap">
+        <div class="notice">هیچ زانیارییەکی نهێنی، وشەی نهێنی یان ژمارەی بانکی مەنووسە.</div>
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="پەیامەکەت لێرە بنووسە..." maxlength="5000"></textarea>
+          <button class="send-btn" id="sendBtn" type="submit" aria-label="ناردن">➤</button>
+        </form>
+        <div class="composer-foot"><span>AI دەتوانێت هەڵە بکات؛ وەڵامە گرنگەکان بپشکنە.</span><span>کوردیی سۆرانی</span></div>
+      </div>
+    </section>
+  </main>
+  <div class="age-overlay" id="ageOverlay">
+    <div class="age-card"><div class="age-symbol">18+</div><p class="eyebrow">بەخێربێیت</p><h2>Kurdish Private AI</h2>
+      <p>ئەم ماڵپەڕە بۆ بەکارهێنەرانی ١٨ ساڵ و سەرووترە. بەردەوامبوون واتە پشتڕاست دەکەیتەوە کە تەمەنت ١٨ ساڵ یان زیاترە.</p>
+      <label class="check-row"><input type="checkbox" id="ageCheck"> من ١٨ ساڵ یان زیاترەم.</label>
+      <button class="primary-btn" id="enterBtn" disabled>چوونە ژوورەوە</button>
+      <small>ڕەزامەندی، یاسا و پاراستنی کەرامەتی هەموو کەسێک پێویستە.</small>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
